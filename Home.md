@@ -1,1 +1,1 @@
-Welcome to the Hemsideprojekt-1 wiki!
+Skola: någonting blabla. Jag har börjat med *uppgiften*.
