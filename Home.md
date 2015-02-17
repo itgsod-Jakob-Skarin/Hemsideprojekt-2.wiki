@@ -1,1 +1,1 @@
-Skola: någonting blabla. Jag har börjat med *uppgiften*.
+Skola: någonting blabla. Jag har *börjat* med uppgiften.
